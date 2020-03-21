@@ -6,3 +6,6 @@ try https://stackoverflow.com/questions/52805115/certificate-verify-failed-unabl
 ## switch to zsh on mac and vs code
 https://medium.com/fbdevclagos/updating-visual-studio-code-default-terminal-shell-from-bash-to-zsh-711c40d6f8dc
 https://www.howtogeek.com/444596/how-to-change-the-default-shell-to-bash-in-macos-catalina/
+
+## Run tests on VS code
+https://code.visualstudio.com/docs/python/testing
