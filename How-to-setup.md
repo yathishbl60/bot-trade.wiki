@@ -9,3 +9,6 @@ https://www.howtogeek.com/444596/how-to-change-the-default-shell-to-bash-in-maco
 
 ## Run tests on VS code
 https://code.visualstudio.com/docs/python/testing
+
+## Binance
+Login to binance -> API management -> create api key
