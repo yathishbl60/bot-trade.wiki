@@ -1,5 +1,10 @@
 Welcome to the bot-trade wiki!
 
+## Python extensions for VS code  (https://youtu.be/W--_EOzdTHk)
+* install python, setup venv, activate using `source ./venv/bin/activate`
+* install extension Python Test Explorer for Visual Studio Code
+* install extension AREPL for python: real-time python scratchpad
+
 ## Install ssl certificate on mac if got error when running
 try https://stackoverflow.com/questions/52805115/certificate-verify-failed-unable-to-get-local-issuer-certificate
 
